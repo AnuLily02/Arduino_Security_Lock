@@ -10,7 +10,7 @@ A secure, interactive door-lock prototype built using an Arduino Uno, a 4x4 matr
 * **Error Handling & Lockout:** Tracks failed attempts and triggers an active audio-visual security alarm lockout after 3 consecutive wrong tries.
 * **Optimized Wiring:** Uses an I2C communication module to minimize LCD wiring complexity.
 
----
+--- 
 
 ## Component Requirements & Wiring
 
