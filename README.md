@@ -3,7 +3,7 @@
 A secure, interactive door-lock prototype built using an Arduino Uno, a 4x4 matrix keypad, an I2C 16x2 LCD display, a servo motor, and a piezo buzzer. 
 
 ---
-
+ 
 ## Features
 * **Secure PIN Entry:** Real-time character masking (`*`) on the LCD screen during input.
 * **Actuator Control:** Automatically unlocks a servo motor upon entering the correct PIN (`1234`) and relocks after 5 seconds.
